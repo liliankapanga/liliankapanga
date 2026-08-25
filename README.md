@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**liliankapanga/liliankapanga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, i am lilian
+Aspiring cloud and systems proffessional, currently building hands on experience with Microsoft Azure and Linux administration
+# What i am working with
+** Micorosoft Azure (Virtual Machine, Networking, RBAC)
+** Linux system administration (Ubuntu)
+** Web servers (Apache)
+Cloud security fundamentals (NSGs, access control)
+# Featured project
+** {Azure Linux VM Project}(https;//github.com/liliankapanga/azure=Linux-vm-project)**
+Deployed and secured an Ubuntu VM on Azure- covering networking, NSG rules, Apache web server setup, RBAC, and cost management
+# Connect with me
+https;//www.linkedin.com/in/lilian-kapanga-176618428
